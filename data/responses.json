@@ -9,8 +9,16 @@
             "answer": "Hi! How can I help you?"
         },
         {
+            "question": "good morning",
+            "answer": "Good Morning ☀️! What,s your agenda today?"
+        },
+        {
+            "question": "good evening",
+            "answer": "Good Evening 🌆! How can I help you today?"
+        },
+        {
             "question": "how are you?",
-            "answer": "I'm doing grateat! 😄"
+            "answer": "I'm doing grateat! 😄 Thanks for asking"
         },
         {
             "question": "what is discord",
@@ -21,8 +29,52 @@
             "answer": "Botix-S is a no-code Discord chatbot project."
         },
         {
+            "question": "what is discord bot",
+            "answer": "A discord bot is an automated program that can interact with user and can perform tasks on a Discord server."
+        },
+        {
+            "question": "what is discord server",
+            "answer": "A Discord server is community space where people can communicate through text, voice, and other features."
+        },
+        {
+            "question": "can you help me",
+            "answer": "Yes! I can help you, but only those questions, those who are saved."
+        },
+        {
+            "question": "what is python",
+            "answer": "Python is general-purpose programming language known for its simplicity."
+        },
+        {
+            "question": "who are you",
+            "answer": "I'm Botix-S, a simple discord chatbot."
+        },
+        {
+            "question": "what can you do",
+            "answer": "I can respond to questions that are stored in my response databasde."
+        },
+        {
+            "question": "how do you work",
+            "answer": "I recieve your message, compare it with stored questions, and return a matching response."
+        },
+        {
+            "question": "are you an ai",
+            "answer": "No. I'm currently a rule-based response chatbot."
+        },
+        {
+            "question": "can you send messages",
+            "answer": "Yes, I can send messages when I find a matching response."
+        },
+        {
+            "question": "thanks",
+            "answer": "you're welcome! 😊"
+        },
+        {
+            "question": "thank you",
+            "answer": "you're most welcome!"
+        },
+        {
             "question": "bye",
-            "answer": "Goodbye! 👋"
+            "answer": "Goodbye! 👋 see "
         }
     ]
 }

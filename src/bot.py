@@ -29,7 +29,7 @@ async def on_message(message):
     user_message = message.content.lower()
 
     for item in data["responses"]:
-        if user_message in item["question"].lower() or item["question"].lower() in user_message:
+        if user_message in item["question"].lower():
             await message.channel.send(item["answer"])
             return
 
