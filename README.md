@@ -46,8 +46,11 @@
 </div>
 
 Botix-S follows a straightforward response-based architecture.
+
+<div align="center">
+
 ```
-Discord User
+       Discord User
              |
              v
        User Message
@@ -65,7 +68,9 @@ Discord User
        Matching Answer
              |
              v
-```
+```  
+</div>
+
 When a user sends a message in a Discord channel:
 
 1. Botix-S recieves the message through the Discord Gateway.
