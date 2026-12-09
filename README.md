@@ -77,11 +77,6 @@ When a user sends a message in a Discord channel:
 
 <div align="center">
 
-## ✨ Core Features
-</div>
-
-<div align="center">
-
 ## 📂 Project Structure
 </div>
 
