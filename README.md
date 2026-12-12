@@ -65,6 +65,7 @@ Botix-S follows a straightforward response-based architecture.
        Matching Answer
              |
              v
+       Discord Reply
 ```  
 When a user sends a message in a Discord channel:
 
