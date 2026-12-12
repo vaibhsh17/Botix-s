@@ -138,7 +138,7 @@ These limitations define the current development stage and provide opportunities
 
 <div align="center">
 
-🧭 Project Philosophy
+## 🧭 Project Philosophy
 </div>
 
 Botix-S is built around a simple idea:
