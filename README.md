@@ -144,3 +144,5 @@ These limitations define the current development stage and provide opportunities
 Botix-S is built around a simple idea:
 
 "**Keep the logic simple. Make customization easier. Build for growth.**"
+
+The project starts with the fundamentals of chatbot development while maintaining a structure that can be extended with more advanced functionality over time.
