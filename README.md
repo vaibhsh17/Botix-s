@@ -135,3 +135,12 @@ Its current limitations include:
 - The bot runs only while its Python process remains active.
 
 These limitations define the current development stage and provide opportunities for future improvements.
+
+<div align="center">
+
+🧭 Project Philosophy
+</div>
+
+Botix-S is built around a simple idea:
+
+"**Keep the logic simple. Make customization easier. Build for growth.**"
