@@ -95,7 +95,7 @@ Botix-S/
 ├── requirements.txt
 ├── makefile
 ├── licence
-├──
+├── contributors.md
 └── README.md
 ```
 
