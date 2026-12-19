@@ -93,6 +93,9 @@ Botix-S/
 ├── .env
 ├── .gitignore
 ├── requirements.txt
+├── makefile
+├── licence
+├──
 └── README.md
 ```
 
