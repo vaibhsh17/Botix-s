@@ -165,6 +165,11 @@ Planned improvements:
 
 <div align="center">
 
+## 📘About This Version
+</div>
+
+<div align="center">
+
 ## 🧭 Project Philosophy
 </div>
 
