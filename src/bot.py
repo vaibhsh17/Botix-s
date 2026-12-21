@@ -1,4 +1,3 @@
-
 import discord
 from discord.ext import commands
 from dotenv import load_dotenv
@@ -19,12 +18,10 @@ intents.message_content = True
 
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-
 def normalize_text(text):
     text = text.casefold().strip()
     text = re.sub(r"[^\w\s]", "", text)
     return " ".join(text.split())
-
 
 def load_responses():
     try:
@@ -82,7 +79,6 @@ def load_responses():
 
     return valid_responses
 
-
 @bot.event
 async def on_ready():
     print(f"Botix-S is online as {bot.user}")
@@ -111,7 +107,6 @@ async def on_message(message):
             break
 
     await bot.process_commands(message)
-
 
 if not TOKEN:
     raise SystemExit("[ERROR] DISCORD_TOKEN is missing from .env")
