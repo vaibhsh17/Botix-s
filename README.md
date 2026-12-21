@@ -141,10 +141,24 @@ These limitations define the current development stage and provide opportunities
 
 <div align="center">
 
-## Vision & Future Imporvements
+## 🌱 Vision & Future Imporvements
 </div>
 
 Botix-S aim to envolve from a basic response-based Discord chatbot into a more flexible and customizable chatbot system.
+
+Planned improvements:
+
+- Fallback responses for unknown questions.
+- Smarter question matching.
+- Improved error handling and validation.
+- Duplicate question detection.
+- Dynamic response management.
+- Web-based chatbot dashboard.
+- No-code question-and-answer management.
+- Multiple chatbot configurations.
+- Optional AI integration.
+- Cloud-based deployment.
+- Bot usage statistics.
 
 <div align="center">
 
