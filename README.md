@@ -84,18 +84,21 @@ When a user sends a message in a Discord channel:
 ```
 Botix-S/
 │
+├── assets/
+│
 ├── data/
 │   └── responses.json
+│
+├── docs/
+│
+├── snippets/
 │
 ├── src/
 │   └── bot.py
 │
-├── .env
 ├── .gitignore
+├── .env.example
 ├── requirements.txt
-├── makefile
-├── licence
-├── contributors.md
 └── README.md
 ```
 
