@@ -141,6 +141,13 @@ These limitations define the current development stage and provide opportunities
 
 <div align="center">
 
+## Vision & Future Imporvements
+</div>
+
+Botix-S aim to envolve from a basic response-based Discord chatbot into a more flexible and customizable chatbot system.
+
+<div align="center">
+
 ## 🧭 Project Philosophy
 </div>
 
