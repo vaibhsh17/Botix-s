@@ -168,9 +168,11 @@ Planned improvements:
 ## 📘About This Version
 </div>
 
-v0.1.0 — Initial Working Version
+**v0.1.0 — Initial Working Version**
 
 This version  establishes the core functionality of Botix-S, including Discord interation, message handling, JSON-based response storage, and automated replies.
+
+The next development stages will focus on improving response management, relaibility, and customization
 
 <div align="center">
 
