@@ -133,7 +133,8 @@ Botix-S/
 
 Botix-S is currently a basic response-based chatbot.
 
-Its current limitations include:
+**Its current limitations include**:
+
 - Responses depend on predefined questions and answers.
 - New Q & A entries must be added to the JSON data.
 - It does not currently use an AI model.
