@@ -67,7 +67,7 @@ Botix-S follows a straightforward response-based architecture.
              v
        Discord Reply
 ```  
-When a user sends a message in a Discord channel:
+**When a user sends a message in a Discord channel**:
 
 1. Botix-S recieves the message through the Discord Gateway.
 2. The message is checked against the stored questions.
