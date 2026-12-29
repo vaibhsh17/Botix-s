@@ -149,7 +149,7 @@ These limitations define the current development stage and provide opportunities
 
 Botix-S aim to envolve from a basic response-based Discord chatbot into a more flexible and customizable chatbot system.
 
-Planned improvements:
+**Planned improvements**:
 
 - Fallback responses for unknown questions.
 - Smarter question matching.
